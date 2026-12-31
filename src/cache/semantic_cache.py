@@ -1,3 +1,4 @@
+import os
 import sqlite3
 import json
 import numpy as np
@@ -101,4 +102,3 @@ class SemanticCache:
             print("[SemanticCache Write] Cache updated successfully!")
         except Exception as e:
             print(f"[SemanticCache Error] Failed writing cache: {e}")
-import os # Explicit import for internal os usage inside class
