@@ -75,7 +75,7 @@ st.markdown("""
         margin: 4px;
     }
 </style>
-""", unsafe_allow_allowed_html=True, unsafe_allow_html=True)
+""", unsafe_allow_html=True)
 
 # ------------------------------------------------------------------------------
 # Sidebar and App Configurations
